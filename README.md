@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-manipur-resume-template?ref=github)
 
-![NIT Manipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20973-ebd2-77a9-9a15-66724ee6d308/1798121338615.webp)
+![NIT Manipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20973-ebd2-77a9-9a15-66724ee6d308/1798794896107.webp)
 
 [Download the sample PDF](nit-manipur-resume-template.pdf)
 
